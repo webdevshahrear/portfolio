@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALEXANDER NOIR — Actor & Film Artist</title>
+
+  <!-- ── Bootstrap 5 CSS ── -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ── Bootstrap Icons ── -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- ── Google Fonts ── -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Tenor+Sans&display=swap" rel="stylesheet">
+
+  <!-- ── Custom CSS ── -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       CUSTOM CURSOR
+  ══════════════════════════════════════ -->
+  <div class="cur" id="cur">
+    <div class="cur-dot" id="cDot"></div>
+    <div class="cur-ring" id="cRing"></div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR — Bootstrap Navbar
+  ══════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">Alexander Noir</a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#films">Films</a></li>
+          <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#showreel">Showreel</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Press</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-link nav-book-btn" href="#contact">
+              <i class="bi bi-calendar2-check me-1"></i> Book Now
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero">
+    <!-- Background image + gradient -->
+    <div class="hero-bg">
+      <img class="hero-bg-img" id="heroBgImg"
+        src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1600&q=80"
+        alt="Cinematic background">
+      <div class="hero-grad"></div>
+    </div>
+
+    <!-- Grid overlay -->
+    <div class="hero-gridlines"></div>
+
+    <!-- Gold ambient glow -->
+    <div class="hero-glow"></div>
+
+    <!-- Actor portrait (right side) -->
+    <img class="hero-actor-img" id="heroActor"
+      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80"
+      alt="Alexander Noir">
+
+    <!-- Hero content -->
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7 col-xl-6">
+          <div class="hero-inner">
+
+            <div class="hero-eyebrow">
+              <i class="bi bi-star-fill" style="font-size:.55rem"></i>
+              Award-winning Actor · Film Artist
+            </div>
+
+            <h1 class="hero-name">
+              Alexander<em>Noir</em>
+            </h1>
+
+            <p class="hero-sub">Where darkness meets the art of storytelling</p>
+
+            <!-- Stats -->
+            <div class="hero-stats d-flex align-items-center gap-3 flex-wrap">
+              <div class="text-center">
+                <div class="stat-num">24</div>
+                <div class="stat-label">Films</div>
+              </div>
+              <div class="stat-divider d-none d-sm-block"></div>
+              <div class="text-center">
+                <div class="stat-num">08</div>
+                <div class="stat-label">Awards</div>
+              </div>
+              <div class="stat-divider d-none d-sm-block"></div>
+              <div class="text-center">
+                <div class="stat-num">15</div>
+                <div class="stat-label">Years</div>
+              </div>
+            </div>
+
+            <!-- CTAs -->
+            <div class="hero-btns d-flex align-items-center flex-wrap gap-4">
+              <a href="#films" class="btn-gold">
+                <span>View Filmography</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="#showreel" class="btn-ghost">
+                <div class="play-ring">
+                  <i class="bi bi-play-fill" style="color:var(--gold); font-size:1rem"></i>
+                </div>
+                Watch Showreel
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll-ind">
+      <span>Scroll</span>
+      <div class="scroll-ln"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Portrait -->
+        <div class="col-lg-5 reveal-l">
+          <div class="about-img-wrap">
+            <div class="about-frame">
+              <div class="ac tl"></div>
+              <div class="ac tr"></div>
+              <div class="ac bl"></div>
+              <div class="ac br"></div>
+            </div>
+            <img class="about-img"
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700&q=85"
+              alt="Alexander Noir portrait">
+            <div class="about-badge">
+              <div class="badge-n">15</div>
+              <div class="badge-l">Years</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio content -->
+        <div class="col-lg-7 reveal-r">
+          <div class="about-eyebrow">
+            <i class="bi bi-person-circle" style="font-size:.8rem"></i>
+            The Artist
+          </div>
+          <h2 class="section-title mb-4">Crafting <em>Truth</em><br>Through Story</h2>
+          <blockquote class="about-quote">"Every role is a new life lived completely."</blockquote>
+          <p class="about-text">
+            Alexander Noir is an internationally acclaimed actor whose performances have redefined modern cinema.
+            Trained at the Royal Academy of Dramatic Art, he brings rare depth and vulnerability to every character —
+            inhabiting the quiet devastation of a man unraveling or the controlled fury of a villain at the edge.
+          </p>
+          <p class="about-text">
+            His work spans intimate independent dramas to global blockbusters, earning recognition from Cannes to
+            Hollywood. Directors across generations return for the same quality: an uncompromising presence that
+            makes audiences believe.
+          </p>
+          <div class="mt-4">
+            <span class="skill-tag"><i class="bi bi-mask me-1"></i>Method Acting</span>
+            <span class="skill-tag"><i class="bi bi-book me-1"></i>Shakespearean Training</span>
+            <span class="skill-tag"><i class="bi bi-camera-video me-1"></i>Motion Capture</span>
+            <span class="skill-tag"><i class="bi bi-mic me-1"></i>Voice &amp; Dialect</span>
+            <span class="skill-tag"><i class="bi bi-lightning me-1"></i>Action &amp; Stunts</span>
+            <span class="skill-tag"><i class="bi bi-stars me-1"></i>Dramatic Arts</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FILMS
+  ══════════════════════════════════════ -->
+  <section id="films">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="text-center mb-5 reveal">
+        <div class="section-eyebrow">
+          <i class="bi bi-film" style="font-size:.7rem"></i> Filmography
+        </div>
+        <h2 class="section-title">Featured <em>Films</em></h2>
+      </div>
+
+      <!-- Filter bar -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5 reveal" id="filterBar">
+        <button class="filter-btn active" data-filter="all">
+          <i class="bi bi-grid me-1"></i> All Films
+        </button>
+        <button class="filter-btn" data-filter="Thriller">
+          <i class="bi bi-exclamation-diamond me-1"></i> Thriller
+        </button>
+        <button class="filter-btn" data-filter="Drama">
+          <i class="bi bi-heart me-1"></i> Drama
+        </button>
+        <button class="filter-btn" data-filter="Action">
+          <i class="bi bi-lightning me-1"></i> Action
+        </button>
+        <button class="filter-btn" data-filter="Crime">
+          <i class="bi bi-shield me-1"></i> Crime
+        </button>
+        <button class="filter-btn" data-filter="Sci-Fi">
+          <i class="bi bi-stars me-1"></i> Sci-Fi
+        </button>
+      </div>
+
+      <!-- Movie cards — rendered by JS -->
+      <div class="row g-4" id="moviesGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FILM MODAL — Bootstrap Modal
+  ══════════════════════════════════════ -->
+  <div class="modal fade" id="filmModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body px-4 pt-2">
+          <!-- Film info row -->
+          <div class="d-flex gap-4 mb-4">
+            <div class="modal-film-poster">
+              <img id="mImg" src="" alt="">
+            </div>
+            <div class="flex-grow-1">
+              <div class="mb-2">
+                <span class="modal-film-genre" id="mGenre"></span>
+                <span class="modal-film-year"  id="mYear"></span>
+              </div>
+              <h3 class="modal-film-title" id="mTitle"></h3>
+              <div class="modal-film-role"  id="mRole"></div>
+              <p  class="modal-film-desc"   id="mDesc"></p>
+            </div>
+          </div>
+
+          <hr class="gold-hr">
+
+          <!-- Streaming platforms — rendered by JS -->
+          <div class="plat-title">
+            <i class="bi bi-play-circle me-2" style="color:var(--gold)"></i>Watch On Platform
+          </div>
+          <div class="row g-2 px-3 pb-3" id="mPlats"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       AWARDS
+  ══════════════════════════════════════ -->
+  <section id="awards">
+    <div class="container">
+
+      <div class="text-center mb-5 reveal">
+        <div class="section-eyebrow">
+          <i class="bi bi-trophy" style="font-size:.7rem"></i> Recognition
+        </div>
+        <h2 class="section-title">Awards &amp; <em>Honours</em></h2>
+      </div>
+
+      <!-- Award cards — rendered by JS -->
+      <div class="row g-0" id="awardsGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       GALLERY
+  ══════════════════════════════════════ -->
+  <section id="gallery">
+    <div class="container">
+
+      <div class="text-center mb-5 reveal">
+        <div class="section-eyebrow">
+          <i class="bi bi-images" style="font-size:.7rem"></i> Visual Archive
+        </div>
+        <h2 class="section-title">The <em>Gallery</em></h2>
+      </div>
+
+      <!-- Row 1 — asymmetric layout -->
+      <div class="row g-2 mb-2">
+        <div class="col-md-5">
+          <div class="gal-item gal-main reveal">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=900&q=85" alt="On Set" loading="lazy">
+            <div class="gal-item-overlay">
+              <span class="gal-label"><i class="bi bi-camera-video me-2"></i>On Set — The Last Meridian</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-7">
+          <div class="row g-2">
+            <div class="col-7">
+              <div class="gal-item gal-sm reveal" style="transition-delay:.08s">
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=700&q=85" alt="Red Carpet" loading="lazy">
+                <div class="gal-item-overlay">
+                  <span class="gal-label"><i class="bi bi-star me-2"></i>Cannes 2022</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-5">
+              <div class="gal-item gal-sm reveal" style="transition-delay:.12s">
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=85" alt="Behind Lens" loading="lazy">
+                <div class="gal-item-overlay">
+                  <span class="gal-label"><i class="bi bi-camera me-2"></i>Behind the Lens</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="gal-item gal-wide reveal" style="transition-delay:.16s">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=900&q=85" alt="BAFTA Night" loading="lazy">
+                <div class="gal-item-overlay">
+                  <span class="gal-label"><i class="bi bi-trophy me-2"></i>BAFTA Ceremony Night</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="row g-2">
+        <div class="col-md-4">
+          <div class="gal-item gal-sm reveal" style="transition-delay:.2s">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=85" alt="Filming" loading="lazy">
+            <div class="gal-item-overlay">
+              <span class="gal-label"><i class="bi bi-film me-2"></i>Embers of Vienna Set</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="gal-item gal-sm reveal" style="transition-delay:.24s">
+            <img src="https://images.unsplash.com/photo-1514565131-fce0801e6d41?w=600&q=85" alt="Tokyo" loading="lazy">
+            <div class="gal-item-overlay">
+              <span class="gal-label"><i class="bi bi-geo me-2"></i>Press Tour — Tokyo</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="gal-item gal-sm reveal" style="transition-delay:.28s">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=85" alt="Venice" loading="lazy">
+            <div class="gal-item-overlay">
+              <span class="gal-label"><i class="bi bi-award me-2"></i>Venice Film Festival</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SHOWREEL
+  ══════════════════════════════════════ -->
+  <section id="showreel">
+    <div class="container">
+
+      <div class="text-center mb-5 reveal">
+        <div class="section-eyebrow">
+          <i class="bi bi-play-circle" style="font-size:.7rem"></i> Showreel
+        </div>
+        <h2 class="section-title">The <em>Reel</em></h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10 reveal">
+
+          <!-- Video frame -->
+          <div class="reel-frame">
+            <img class="reel-bg"
+              src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1400&q=80" alt="Showreel">
+            <div class="reel-overlay" id="reelBtn">
+              <div class="reel-play-btn">
+                <i class="bi bi-play-fill" style="color:var(--gold); font-size:1.8rem; margin-left:4px"></i>
+              </div>
+              <div class="reel-txt">Alexander Noir — Official Showreel 2024</div>
+            </div>
+          </div>
+
+          <!-- Stats row -->
+          <div class="row text-center mt-5 reel-stats">
+            <div class="col-4">
+              <div class="reel-stat-num">24</div>
+              <div class="reel-stat-label"><i class="bi bi-film me-1"></i>Feature Films</div>
+            </div>
+            <div class="col-4">
+              <div class="reel-stat-num">5M+</div>
+              <div class="reel-stat-label"><i class="bi bi-eye me-1"></i>Global Views</div>
+            </div>
+            <div class="col-4">
+              <div class="reel-stat-num">32</div>
+              <div class="reel-stat-label"><i class="bi bi-globe me-1"></i>Countries</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════ -->
+  <section id="testimonials">
+    <div class="container">
+
+      <div class="text-center mb-5 reveal">
+        <div class="section-eyebrow">
+          <i class="bi bi-chat-quote" style="font-size:.7rem"></i> Press &amp; Directors
+        </div>
+        <h2 class="section-title"><em>What They</em> Say</h2>
+      </div>
+
+      <!-- Testimonial cards — rendered by JS -->
+      <div class="row g-4" id="testiGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Contact info -->
+        <div class="col-lg-5 reveal-l">
+          <div class="about-eyebrow mb-3">
+            <i class="bi bi-envelope" style="font-size:.8rem"></i> Contact
+          </div>
+          <h2 class="contact-title">Let's Create<br><em>Something</em><br>Extraordinary.</h2>
+          <p class="contact-text">
+            For film projects, brand partnerships, speaking engagements, and press inquiries —
+            reach out to the official management team.
+          </p>
+
+          <div class="d-flex flex-column gap-4">
+            <div class="d-flex align-items-center gap-3 pb-3" style="border-bottom:1px solid var(--b-subtle)">
+              <div class="contact-icon-box">
+                <i class="bi bi-envelope-fill" style="font-size:1rem"></i>
+              </div>
+              <div>
+                <div class="contact-lbl">Management</div>
+                <div class="contact-val">management@alexandernoir.com</div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 pb-3" style="border-bottom:1px solid var(--b-subtle)">
+              <div class="contact-icon-box">
+                <i class="bi bi-telephone-fill" style="font-size:1rem"></i>
+              </div>
+              <div>
+                <div class="contact-lbl">Bookings</div>
+                <div class="contact-val">+1 (310) 555-0178</div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 pb-3" style="border-bottom:1px solid var(--b-subtle)">
+              <div class="contact-icon-box">
+                <i class="bi bi-geo-alt-fill" style="font-size:1rem"></i>
+              </div>
+              <div>
+                <div class="contact-lbl">Base</div>
+                <div class="contact-val">Los Angeles &amp; London</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="col-lg-7 reveal-r">
+          <form onsubmit="handleSubmit(event)">
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label class="form-label-gold">First Name</label>
+                <input type="text" class="form-control-dark" placeholder="John">
+              </div>
+              <div class="col-6">
+                <label class="form-label-gold">Last Name</label>
+                <input type="text" class="form-control-dark" placeholder="Doe">
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label-gold">Email Address</label>
+              <input type="email" class="form-control-dark" placeholder="john@studio.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label-gold">Inquiry Type</label>
+              <input type="text" class="form-control-dark" placeholder="Film Project / Brand / Press...">
+            </div>
+            <div class="mb-4">
+              <label class="form-label-gold">Message</label>
+              <textarea class="form-control-dark" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit-gold">
+              <span><i class="bi bi-send me-2"></i>Send Inquiry</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+
+      <div class="row g-5 mb-5">
+
+        <!-- Brand -->
+        <div class="col-lg-4">
+          <div class="footer-brand">Alexander<br>Noir</div>
+          <p class="footer-brand-tag">
+            Internationally acclaimed actor, storyteller, and artist.
+            Represented globally by Noir Entertainment Group.
+          </p>
+          <div class="d-flex gap-2 mt-4">
+            <a href="#" class="soc-btn" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="soc-btn" title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="soc-btn" title="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="soc-btn" title="X/Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="soc-btn" title="IMDb"><i class="bi bi-camera-reels"></i></a>
+          </div>
+        </div>
+
+        <!-- Navigation links -->
+        <div class="col-6 col-lg-2">
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="#about"><i class="bi bi-person me-2 text-gold"></i>About</a></li>
+            <li><a href="#films"><i class="bi bi-film me-2 text-gold"></i>Filmography</a></li>
+            <li><a href="#awards"><i class="bi bi-trophy me-2 text-gold"></i>Awards</a></li>
+            <li><a href="#gallery"><i class="bi bi-images me-2 text-gold"></i>Gallery</a></li>
+            <li><a href="#showreel"><i class="bi bi-play-circle me-2 text-gold"></i>Showreel</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="col-6 col-lg-3">
+          <div class="footer-col-title">Services</div>
+          <ul class="footer-links">
+            <li><a href="#contact"><i class="bi bi-camera-video me-2 text-gold"></i>Film Projects</a></li>
+            <li><a href="#contact"><i class="bi bi-badge-ad me-2 text-gold"></i>Brand Campaigns</a></li>
+            <li><a href="#contact"><i class="bi bi-newspaper me-2 text-gold"></i>Press &amp; Media</a></li>
+            <li><a href="#contact"><i class="bi bi-mic me-2 text-gold"></i>Speaking</a></li>
+            <li><a href="#contact"><i class="bi bi-calendar-event me-2 text-gold"></i>Appearances</a></li>
+          </ul>
+        </div>
+
+        <!-- Management -->
+        <div class="col-6 col-lg-3">
+          <div class="footer-col-title">Management</div>
+          <ul class="footer-links">
+            <li><a href="#"><i class="bi bi-building me-2 text-gold"></i>Noir Entertainment</a></li>
+            <li><a href="#"><i class="bi bi-briefcase me-2 text-gold"></i>WME Agency</a></li>
+            <li><a href="#"><i class="bi bi-file-earmark me-2 text-gold"></i>Press Kit</a></li>
+            <li><a href="#"><i class="bi bi-collection me-2 text-gold"></i>IMDb Profile</a></li>
+            <li><a href="#"><i class="bi bi-cloud-download me-2 text-gold"></i>Media Assets</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr style="border-color:var(--b-subtle)">
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-2">
+        <div class="footer-copy">
+          <i class="bi bi-c-circle me-1"></i>
+          2024 Alexander Noir. All rights reserved. Managed by Noir Entertainment Group.
+        </div>
+        <div class="d-flex gap-4">
+          <a href="#" class="footer-bot-link">Privacy</a>
+          <a href="#" class="footer-bot-link">Terms</a>
+          <a href="#" class="footer-bot-link">Sitemap</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ── Bootstrap 5 JS Bundle ── -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ── Custom JS ── -->
+  <script src="script.js"></script>
+
+</body>
+</html>
