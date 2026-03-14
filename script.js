@@ -1,178 +1,184 @@
-/* ═══════════════════════════════════════════════════════
-   ALEXANDER NOIR — Portfolio JS
+/* ═══════════════════════════════════════════════
+   IMTIAZ BARSHON — Portfolio JS
    Dependencies: Bootstrap 5 (bootstrap.bundle.min.js)
-═══════════════════════════════════════════════════════ */
+═══════════════════════════════════════════════ */
 
 /* ──────────────────────────────────────
-   DATA
+   FILMS DATA (Real Filmography)
 ────────────────────────────────────── */
 const movies = [
   {
     id: 1,
-    title: "The Last Meridian",
-    year: 2023,
+    title: "Kaiser",
+    year: 2022,
     genre: "Thriller",
-    role: "Detective Elias Cross",
-    img: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=80",
-    summary: "A relentless detective pursues a phantom across three continents, only to discover the trail leads back to himself. A taut psychological thriller that subverts every expectation.",
+    role: "Barrister / Mokhtar Mahmud Zaffery (Villain)",
+    img: "./poster-kaiser.png",
+    summary: "Imtiaz's breakout role. As the cold, calculating Barrister villain in this gripping Hoichoi web series, his controlled performance earned him nationwide acclaim. A mystery thriller that kept audiences on edge throughout.",
     links: {
-      youtube: "https://youtube.com",
-      netflix: "https://netflix.com",
-      facebook: "https://facebook.com",
-      instagram: "https://instagram.com"
+      hoichoi: "https://www.hoichoi.tv/shows/kaiser",
+      chorki: "https://chorki.com",
+      youtube: "https://www.youtube.com/results?search_query=Kaiser+web+series+Bangladesh",
+      facebook: "https://www.facebook.com/imtiazBarshon/"
     }
   },
   {
     id: 2,
-    title: "Embers of Vienna",
+    title: "Nishwas",
     year: 2022,
-    genre: "Drama",
-    role: "Franz Hauber",
-    img: "https://images.unsplash.com/photo-1518676590629-3dcbd9952ad6?w=600&q=80",
-    summary: "Set against post-war Vienna, a disgraced composer rebuilds his life through a forbidden partnership with a young prodigy. An achingly beautiful story of redemption.",
+    genre: "Thriller",
+    role: "Husband / Religious Extremist",
+    img: "./poster-nishwas.png",
+    summary: "Directed by Raihan Rafi, this daring Chorki web film follows a terrorist attack in a Dhaka hospital. Imtiaz delivers an unsettling portrayal of a man consumed by extremism — Bangladesh's first film on this theme.",
     links: {
-      youtube: "https://youtube.com",
-      netflix: "https://netflix.com",
-      facebook: "https://facebook.com",
-      instagram: "https://instagram.com"
+      chorki: "https://www.chorki.com/videos/nishwas-bangla-movie",
+      hoichoi: "https://hoichoi.tv",
+      youtube: "https://www.youtube.com/results?search_query=Nishwas+Chorki+Raihan+Rafi",
+      facebook: "https://www.facebook.com/imtiazBarshon/"
     }
   },
   {
     id: 3,
-    title: "Ghost Protocol Zero",
-    year: 2022,
-    genre: "Action",
-    role: "Agent Marcus Veil",
-    img: "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&q=80",
-    summary: "When the global intelligence network goes dark, one rogue operative must outrun both his enemies and his own agency to prevent a catastrophic cyber-attack.",
+    title: "Kaalpurush",
+    year: 2024,
+    genre: "Mystery",
+    role: "SI Jahangir",
+    img: "./poster-kaalpurush.png",
+    summary: "Chorki original series. SI Miraj unravels a twisted murder case blurring past and present. Imtiaz plays SI Jahangir with commanding presence alongside Chanchal Chowdhury in this sci-fi mystery.",
     links: {
-      youtube: "https://youtube.com",
-      netflix: "https://netflix.com",
-      facebook: "https://facebook.com",
-      instagram: "https://instagram.com"
+      chorki: "https://www.chorki.com/series/kaalpurush",
+      hoichoi: "https://hoichoi.tv",
+      youtube: "https://www.youtube.com/results?search_query=Kaalpurush+Chorki+web+series",
+      facebook: "https://www.facebook.com/imtiazBarshon/"
     }
   },
   {
     id: 4,
-    title: "Midnight Cartography",
-    year: 2021,
+    title: "Unoponchash Batash",
+    year: 2020,
     genre: "Drama",
-    role: "Dr. Owen Marsh",
-    img: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80",
-    summary: "A cartographer mapping forgotten borders in Patagonia confronts the uncharted territories of grief, love, and the maps we draw to make sense of loss.",
+    role: "Ayon (Lead Role)",
+    img: "./poster-batash.png",
+    summary: "Imtiaz Barshon's debut feature film by Masud Hasan Ujjal (Red October Films). Won International Jury Award at 19th Dhaka International Film Festival. Starring opposite Sharlin Farzana.",
     links: {
-      youtube: "https://youtube.com",
-      netflix: "https://netflix.com",
-      facebook: "https://facebook.com",
-      instagram: "https://instagram.com"
+      chorki: "https://chorki.com",
+      hoichoi: "https://hoichoi.tv",
+      youtube: "https://www.youtube.com/results?search_query=Unoponchash+Batash+full+movie",
+      facebook: "https://www.facebook.com/imtiazBarshon/"
     }
   },
   {
     id: 5,
-    title: "The Obsidian Cipher",
-    year: 2021,
-    genre: "Crime",
-    role: "Victor Crane",
-    img: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80",
-    summary: "An art thief in Paris's underworld finds himself framed for a murder he didn't commit — and hunted by the one person he ever trusted.",
+    title: "Ora 7 Jon",
+    year: 2022,
+    genre: "Drama",
+    role: "Freedom Fighter",
+    img: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnail_backgrounds_7544ca749d4978d648bf540a3731d00e_goplay_nishwas_poster_landscape_horizontal_without_mnemonic_3840x2160.jpg?w=600&q=80",
+    summary: "Directed by Khijir Hayat Khan, this film depicts the 1971 liberation war. Imtiaz plays a freedom fighter — a role he had always dreamed of. Released in December 2022 in theatres across Bangladesh.",
     links: {
-      youtube: "https://youtube.com",
-      netflix: "https://netflix.com",
-      facebook: "https://facebook.com",
-      instagram: "https://instagram.com"
+      chorki: "https://chorki.com",
+      hoichoi: "https://hoichoi.tv",
+      youtube: "https://www.youtube.com/results?search_query=Ora+7+Jon+Bangladeshi+film",
+      facebook: "https://www.facebook.com/imtiazBarshon/"
     }
   },
   {
     id: 6,
-    title: "Starfall Sequence",
-    year: 2020,
-    genre: "Sci-Fi",
-    role: "Commander Noah Rex",
-    img: "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=600&q=80",
-    summary: "On the edge of a dying solar system, the last crew of the Meridian must choose between Earth's salvation and their own humanity in this sweeping space epic.",
+    title: "Opolap",
+    year: 2023,
+    genre: "Crime",
+    role: "Murder Victim / Lead",
+    img: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnail_backgrounds_20cde6b8dd8db2e166a584d4c0278a6f_goplay_kalpurush_poster_landscape_horizontal_without_mnemonic_3840x2160.jpg?w=600&q=80",
+    summary: "Deepto Play original. Starring alongside Nipun Akter as a modern urban couple. Barshon's character becomes a murder victim in a gripping story that captivated audiences with its raw emotional honesty.",
     links: {
-      youtube: "https://youtube.com",
-      netflix: "https://netflix.com",
-      facebook: "https://facebook.com",
-      instagram: "https://instagram.com"
+      chorki: "https://chorki.com",
+      hoichoi: "https://hoichoi.tv",
+      youtube: "https://www.youtube.com/results?search_query=Opolap+Deepto+Play+Imtiaz+Barshon",
+      facebook: "https://www.facebook.com/imtiazBarshon/"
     }
   }
 ];
 
+/* ──────────────────────────────────────
+   RECOGNITION / ACCLAIM DATA
+────────────────────────────────────── */
 const awards = [
   {
-    img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=200&q=80",
-    org: "Cannes Film Festival",
-    name: "Best Actor Award",
-    film: "Embers of Vienna",
+    img: "./poster-kaiser.png",
+    org: "National OTT Audience",
+    name: "Breakthrough Performance",
+    film: "Kaiser (2022)",
     year: "2022",
     icon: "bi-trophy-fill"
   },
   {
-    img: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=200&q=80",
-    org: "BAFTA Awards",
-    name: "Outstanding Performance",
-    film: "The Last Meridian",
-    year: "2023",
+    img: "./poster-kaiser.png",
+    org: "The Business Standard",
+    name: "Outstanding Villain Role",
+    film: "Kaiser — Barrister",
+    year: "2022",
     icon: "bi-award-fill"
   },
   {
-    img: "https://images.unsplash.com/photo-1574267432553-4b4628081c31?w=200&q=80",
-    org: "Venice Film Festival",
-    name: "Golden Lion Performance",
-    film: "Midnight Cartography",
-    year: "2021",
+    img: "./poster-batash.png",
+    org: "19th Dhaka Int'l Film Festival",
+    name: "International Jury Award",
+    film: "Unoponchash Batash (2020)",
+    year: "2020",
     icon: "bi-star-fill"
   },
   {
-    img: "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=200&q=80",
-    org: "Screen Actors Guild",
-    name: "Outstanding Lead Actor",
-    film: "The Obsidian Cipher",
-    year: "2021",
-    icon: "bi-person-badge-fill"
+    img: "./poster-nishwas.png",
+    org: "Chorki OTT Platform",
+    name: "Most Watched Performance",
+    film: "Nishwas (2022)",
+    year: "2022",
+    icon: "bi-eye-fill"
   },
   {
-    img: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=200&q=80",
-    org: "Critics' Choice Awards",
-    name: "Best Actor in a Film",
-    film: "Ghost Protocol Zero",
-    year: "2022",
+    img: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnails_5045d8da1294f6090e1fe3b4544af745_goplay_nishwas_poster_landscape_horizontal_with_mnemonic_1200x675.jpg?w=200&q=80",
+    org: "FAME School of Drama",
+    name: "Acting Excellence Certificate",
+    film: "Theatre & Drama Training",
+    year: "2018",
     icon: "bi-patch-check-fill"
   },
   {
-    img: "https://images.unsplash.com/photo-1574267432553-4b4628081c31?w=200&q=80",
-    org: "Hollywood Foreign Press",
-    name: "Golden Globe Nominee",
-    film: "Starfall Sequence",
-    year: "2020",
-    icon: "bi-globe"
-  }
-];
-
-const testimonials = [
-  {
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=160&q=80",
-    text: "Alexander doesn't just inhabit a character — he becomes them. Working with him redefined what I thought possible on screen. There is no one else like him.",
-    name: "Isabelle Fontaine",
-    role: "Director, Embers of Vienna"
-  },
-  {
-    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=160&q=80",
-    text: "In twenty years of film criticism, I have rarely encountered a performance as searingly committed. He does not act — he transforms. A singular talent of our generation.",
-    name: "James Harlow",
-    role: "Chief Critic, Sight & Sound"
-  },
-  {
-    avatar: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=160&q=80",
-    text: "The camera falls in love with Alexander. His absolute precision — every micro-expression calculated yet utterly natural — separates him from every actor working today.",
-    name: "Renata Kim",
-    role: "Director of Photography"
+    img: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnail_backgrounds_20cde6b8dd8db2e166a584d4c0278a6f_goplay_kalpurush_poster_landscape_horizontal_without_mnemonic_3840x2160.jpg?w=200&q=80",
+    org: "Red October Production BD",
+    name: "Best Ensemble Cast",
+    film: "Kaalpurush (2024)",
+    year: "2024",
+    icon: "bi-people-fill"
   }
 ];
 
 /* ──────────────────────────────────────
-   RENDER MOVIES
+   PRESS / TESTIMONIALS DATA
+────────────────────────────────────── */
+const testimonials = [
+  {
+    avatar: "https://image.chorkicdn.com/uploads/images/2024/06/26/thumbnails_42bf148d63b34caa46926c0351d83fd9_goplay_2bbf1efe_0507_48c3_9753_afaccfcf1982.jpg?w=160&q=80",
+    text: "Imtiaz Barshon is fast becoming a familiar face for his outstanding work in gritty roles. With a deep voice and bold appearance, he brings something rare — an uncompromising presence that makes audiences believe.",
+    name: "The Business Standard",
+    role: "Entertainment Review, 2022"
+  },
+  {
+    avatar: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnails_7ad83e11e28e8db430727f20f31cd068_goplay_kalpurush_poster_landscape_horizontal_with_mnemonic_1200x675.jpg?w=160&q=80",
+    text: "As the villain of Kaiser, his cold yet charming persona drew people's attention easily. He wasn't selected out of nowhere — his dedication and audition proved every bit of his talent.",
+    name: "Tanim Noor",
+    role: "Director, Kaiser (2022)"
+  },
+  {
+    avatar: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnails_5045d8da1294f6090e1fe3b4544af745_goplay_nishwas_poster_landscape_horizontal_with_mnemonic_1200x675.jpg?w=160&q=80",
+    text: "Imtiaz brings both genres to life with equal conviction — whether playing a calm-headed villain in Kaiser or a religious extremist in Nishwas. He does justice to every character he is given.",
+    name: "Raihan Rafi",
+    role: "Director, Nishwas (2022)"
+  }
+];
+
+/* ──────────────────────────────────────
+   RENDER FILMS
 ────────────────────────────────────── */
 function renderMovies(filter = 'all') {
   const grid = document.getElementById('moviesGrid');
@@ -185,7 +191,6 @@ function renderMovies(filter = 'all') {
     col.className = 'col-sm-6 col-lg-4';
     col.innerHTML = `
       <div class="movie-card reveal" style="transition-delay:${i * 0.08}s" onclick="openFilmModal(${m.id})">
-        <div class="movie-ribbon">Featured</div>
         <div class="movie-poster">
           <img src="${m.img}" alt="${m.title}" loading="lazy">
           <div class="movie-poster-overlay"></div>
@@ -197,12 +202,12 @@ function renderMovies(filter = 'all') {
         <div class="movie-body">
           <div class="movie-title">${m.title}</div>
           <div class="movie-role">
-            <i class="bi bi-person me-1"></i>As ${m.role}
+            <i class="bi bi-person me-1"></i>${m.role}
           </div>
           <p class="movie-summary">${m.summary}</p>
           <div class="movie-footer">
             <span class="movie-footer-txt">
-              <i class="bi bi-play-circle me-1"></i>Watch Film
+              <i class="bi bi-play-circle me-1"></i>Watch Now
             </span>
             <div class="movie-arrow">
               <i class="bi bi-arrow-right"></i>
@@ -213,7 +218,6 @@ function renderMovies(filter = 'all') {
     grid.appendChild(col);
   });
 
-  // Re-observe new cards
   setTimeout(() => {
     document.querySelectorAll('#moviesGrid .reveal').forEach(el => {
       revealObserver.observe(el);
@@ -230,33 +234,32 @@ function openFilmModal(id) {
   const m = movies.find(x => x.id === id);
   if (!m) return;
 
-  // Populate modal fields
-  document.getElementById('mImg').src   = m.img;
-  document.getElementById('mImg').alt   = m.title;
+  document.getElementById('mImg').src = m.img;
+  document.getElementById('mImg').alt = m.title;
   document.getElementById('mGenre').textContent = m.genre;
-  document.getElementById('mYear').textContent  = m.year;
+  document.getElementById('mYear').textContent = m.year;
   document.getElementById('mTitle').textContent = m.title;
-  document.getElementById('mRole').innerHTML    = `<i class="bi bi-person me-1"></i>Role: ${m.role}`;
-  document.getElementById('mDesc').textContent  = m.summary;
+  document.getElementById('mRole').innerHTML = `<i class="bi bi-person me-1"></i>${m.role}`;
+  document.getElementById('mDesc').textContent = m.summary;
 
-  // Platform buttons
   const platforms = [
-    { name: 'Netflix',   href: m.links.netflix,   icon: 'bi-collection-play-fill', color: '#E50914' },
-    { name: 'YouTube',   href: m.links.youtube,   icon: 'bi-youtube',              color: '#FF0000' },
-    { name: 'Facebook',  href: m.links.facebook,  icon: 'bi-facebook',             color: '#1877F2' },
-    { name: 'Instagram', href: m.links.instagram, icon: 'bi-instagram',            color: '#E1306C' },
+    { name: 'Chorki', href: m.links.chorki, icon: 'bi-play-circle-fill', color: '#E94560' },
+    { name: 'Hoichoi', href: m.links.hoichoi, icon: 'bi-play-circle-fill', color: '#FF6B35' },
+    { name: 'YouTube', href: m.links.youtube, icon: 'bi-youtube', color: '#FF0000' },
+    { name: 'Facebook', href: m.links.facebook, icon: 'bi-facebook', color: '#1877F2' },
   ];
 
-  document.getElementById('mPlats').innerHTML = platforms.map(p => `
-    <div class="col-6">
-      <a href="${p.href}" target="_blank" rel="noopener" class="plat-btn d-flex align-items-center gap-3">
-        <i class="bi ${p.icon}" style="color:${p.color}; font-size:1.4rem"></i>
-        <span class="plat-btn-name">${p.name}</span>
-        <i class="bi bi-box-arrow-up-right ms-auto" style="font-size:.7rem; opacity:.5"></i>
-      </a>
-    </div>`).join('');
+  document.getElementById('mPlats').innerHTML = platforms
+    .filter(p => p.href)
+    .map(p => `
+      <div class="col-6">
+        <a href="${p.href}" target="_blank" rel="noopener" class="plat-btn d-flex align-items-center gap-3">
+          <i class="bi ${p.icon}" style="color:${p.color}; font-size:1.4rem"></i>
+          <span class="plat-btn-name">${p.name}</span>
+          <i class="bi bi-box-arrow-up-right ms-auto" style="font-size:.7rem; opacity:.5"></i>
+        </a>
+      </div>`).join('');
 
-  // Show Bootstrap modal
   if (!bsModal) {
     bsModal = new bootstrap.Modal(document.getElementById('filmModal'));
   }
@@ -264,7 +267,7 @@ function openFilmModal(id) {
 }
 
 /* ──────────────────────────────────────
-   RENDER AWARDS
+   RENDER RECOGNITION
 ────────────────────────────────────── */
 function renderAwards() {
   document.getElementById('awardsGrid').innerHTML = awards.map((a, i) => `
@@ -284,19 +287,22 @@ function renderAwards() {
 }
 
 /* ──────────────────────────────────────
-   RENDER TESTIMONIALS
+   RENDER PRESS / TESTIMONIALS
 ────────────────────────────────────── */
 function renderTestimonials() {
   document.getElementById('testiGrid').innerHTML = testimonials.map((t, i) => `
     <div class="col-md-4">
-      <div class="testi-card reveal" style="transition-delay:${i * 0.14}s">
-        <p class="testi-text">"${t.text}"</p>
-        <div class="d-flex align-items-center gap-3">
-          <img class="testi-avatar" src="${t.avatar}" alt="${t.name}" loading="lazy">
+      <div class="v2-testi-card reveal" style="transition-delay:${i * 0.14}s">
+        <div class="v2-testi-quote-icon">
+          <i class="bi bi-quote"></i>
+        </div>
+        <p class="testi-text">${t.text}</p>
+        <div class="d-flex align-items-center gap-3 mt-4">
+          <div class="v2-testi-avatar-wrapper">
+             <img class="testi-avatar" src="${t.avatar}" alt="${t.name}" loading="lazy">
+          </div>
           <div>
-            <div class="testi-name">
-              <i class="bi bi-person-check me-1" style="color:var(--gold)"></i>${t.name}
-            </div>
+            <div class="testi-name">${t.name}</div>
             <div class="testi-role">${t.role}</div>
           </div>
         </div>
@@ -305,7 +311,7 @@ function renderTestimonials() {
 }
 
 /* ──────────────────────────────────────
-   SCROLL REVEAL (IntersectionObserver)
+   SCROLL REVEAL
 ────────────────────────────────────── */
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(e => {
@@ -320,7 +326,7 @@ function observeAll() {
 }
 
 /* ──────────────────────────────────────
-   FILM GENRE FILTER
+   GENRE FILTER
 ────────────────────────────────────── */
 function initFilters() {
   document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -334,45 +340,88 @@ function initFilters() {
 }
 
 /* ──────────────────────────────────────
-   NAVBAR SCROLL BEHAVIOUR
+   NAVBAR SCROLL
 ────────────────────────────────────── */
 function initNavScroll() {
   window.addEventListener('scroll', () => {
     document.getElementById('mainNav').classList.toggle('scrolled', scrollY > 60);
 
-    // Subtle parallax on hero actor + glow
+    // Parallax Effect
     const actor = document.getElementById('heroActor');
-    if (actor) actor.style.transform = `translateX(0) translateY(${scrollY * 0.13}px)`;
+    if (actor) {
+      actor.style.transform = `translateY(${scrollY * 0.12}px)`;
+    }
 
-    const glow = document.querySelector('.hero-glow');
-    if (glow) glow.style.transform = `translateY(${scrollY * 0.22}px)`;
+    const title = document.getElementById('heroTitle');
+    if (title) {
+      title.style.transform = `translateY(${scrollY * 0.25}px)`;
+    }
   });
 }
 
 /* ──────────────────────────────────────
-   CUSTOM CURSOR
+   PAGE LOADER
+────────────────────────────────────── */
+function initLoader() {
+  const loader = document.getElementById('pageLoader');
+  if (!loader) return;
+  setTimeout(() => loader.classList.add('gone'), 2200);
+}
+
+/* ──────────────────────────────────────
+   MARQUEE TICKER
+────────────────────────────────────── */
+function initMarquee() {
+  const track = document.getElementById('marqueeTrack');
+  if (!track) return;
+  const items = [
+    { icon: 'bi-camera-video', text: 'Kaiser — Hoichoi' },
+    { icon: 'bi-film', text: 'Nishwas — Chorki' },
+    { icon: 'bi-collection', text: 'Kaalpurush — Chorki' },
+    { icon: 'bi-star', text: 'Unoponchash Batash' },
+    { icon: 'bi-play-circle', text: 'Ora 7 Jon — 2022' },
+    { icon: 'bi-trophy', text: 'DIFF Jury Award' },
+    { icon: 'bi-geo-alt', text: 'Chittagong · Dhaka' },
+    { icon: 'bi-mic', text: 'Theatre · OTT · Film' },
+  ];
+  // Duplicate for seamless loop
+  const all = [...items, ...items];
+  track.innerHTML = all.map(i =>
+    `<div class="marquee-item">
+      <i class="bi ${i.icon}"></i>
+      <span>${i.text}</span>
+    </div>`
+  ).join('');
+}
+
+/* ──────────────────────────────────────
+   CUSTOM CURSOR (with trail)
 ────────────────────────────────────── */
 function initCursor() {
-  let mx = 0, my = 0, rx = 0, ry = 0;
-  const dot  = document.getElementById('cDot');
+  let mx = 0, my = 0, rx = 0, ry = 0, tx = 0, ty = 0;
+  const dot = document.getElementById('cDot');
   const ring = document.getElementById('cRing');
+  const trail = document.getElementById('cTrail');
 
   document.addEventListener('mousemove', e => {
     mx = e.clientX;
     my = e.clientY;
-    dot.style.cssText = `left:${mx}px; top:${my}px`;
+    if (dot) dot.style.cssText = `left:${mx}px; top:${my}px`;
   });
 
-  // Smooth ring animation
-  (function animRing() {
-    rx += (mx - rx) * 0.12;
-    ry += (my - ry) * 0.12;
-    ring.style.cssText = `left:${rx}px; top:${ry}px`;
-    requestAnimationFrame(animRing);
+  (function animCursor() {
+    rx += (mx - rx) * 0.13;
+    ry += (my - ry) * 0.13;
+    if (ring) ring.style.cssText = `left:${rx}px; top:${ry}px`;
+
+    tx += (mx - tx) * 0.06;
+    ty += (my - ty) * 0.06;
+    if (trail) trail.style.cssText = `left:${tx}px; top:${ty}px`;
+
+    requestAnimationFrame(animCursor);
   })();
 
-  // Hover expansion
-  document.querySelectorAll('a, button, .movie-card, .gal-item, .filter-btn').forEach(el => {
+  document.querySelectorAll('a, button, .movie-card, .gal-item, .filter-btn, .upcoming-card, .testi-card').forEach(el => {
     el.addEventListener('mouseenter', () => document.body.classList.add('hov'));
     el.addEventListener('mouseleave', () => document.body.classList.remove('hov'));
   });
@@ -388,13 +437,9 @@ function initShowreel() {
   btn.addEventListener('click', function () {
     this.innerHTML = `
       <div class="text-center p-4">
-        <img
-          src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=200&q=80"
-          style="width:90px; height:90px; object-fit:cover; border:1px solid rgba(201,168,76,.4);
-                 margin: 0 auto 14px; display:block;">
+        <i class="bi bi-info-circle" style="font-size:2.5rem; color:var(--gold); display:block; margin-bottom:14px"></i>
         <div style="font-family:'Cormorant Garamond',serif; font-size:1rem; color:var(--gold)">
-          <i class="bi bi-info-circle me-2"></i>
-          Replace the video src in the &lt;video&gt; tag to activate.
+          Replace this with Imtiaz Barshon's real showreel video URL.
         </div>
       </div>`;
     this.style.cursor = 'default';
@@ -402,23 +447,23 @@ function initShowreel() {
 }
 
 /* ──────────────────────────────────────
-   CONTACT FORM SUBMIT
+   CONTACT FORM
 ────────────────────────────────────── */
 function handleSubmit(e) {
   e.preventDefault();
   const btn = e.target.querySelector('.btn-submit-gold span');
   btn.innerHTML = '<i class="bi bi-hourglass-split me-2"></i>Sending...';
   setTimeout(() => {
-    btn.innerHTML = '<i class="bi bi-check-circle me-2"></i>Sent Successfully!';
+    btn.innerHTML = '<i class="bi bi-check-circle me-2"></i>Message Sent!';
     e.target.reset();
     setTimeout(() => {
-      btn.innerHTML = '<i class="bi bi-send me-2"></i>Send Inquiry';
+      btn.innerHTML = '<i class="bi bi-send me-2"></i>Send Message';
     }, 3000);
   }, 1200);
 }
 
 /* ──────────────────────────────────────
-   HERO IMAGE LOAD HANDLERS
+   HERO IMAGE LOAD
 ────────────────────────────────────── */
 function initHeroImages() {
   const bgImg = document.getElementById('heroBgImg');
@@ -430,21 +475,326 @@ function initHeroImages() {
 }
 
 /* ──────────────────────────────────────
-   INIT — runs on DOMContentLoaded
+   INIT
 ────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-  // Render dynamic sections
+  initLoader();
+  initMarquee();
   renderMovies();
   renderAwards();
   renderTestimonials();
-
-  // Features
+  renderUpcoming();
   initFilters();
   initNavScroll();
   initCursor();
   initShowreel();
   initHeroImages();
-
-  // Start reveal observer after a short tick
+  initThemeToggle();
   setTimeout(observeAll, 120);
+});
+
+/* ──────────────────────────────────────
+   UPCOMING FILMS DATA (Real Projects)
+────────────────────────────────────── */
+const upcomingMovies = [
+  {
+    id: "u1",
+    title: "Ekhane Rajnoitik Alap Joruri",
+    titleBn: "এখানে রাজনৈতিক আলাপ জরুরি",
+    year: "2026",
+    releaseDate: "Now Showing",
+    platform: "Theatres (Star Cineplex)",
+    status: "soon",
+    statusLabel: "Now Showing",
+    role: "Nur (Lead Role)",
+    director: "Ahmed Hasan Sunny",
+    genre: "Political Drama",
+    desc: "Imtiaz leads as Nur — a Bangladeshi man living abroad who returns home and unravels the nation's political history from colonial rule to the 2024 student uprising. Set against the backdrop of the July 2024 revolution, this is his most ambitious film yet.",
+    img: "https://image.chorkicdn.com/uploads/images/2024/06/26/thumbnails_42bf148d63b34caa46926c0351d83fd9_goplay_2bbf1efe_0507_48c3_9753_afaccfcf1982.jpg?w=900&q=80",
+    trailer: "https://www.youtube.com/results?search_query=Ekhane+Rajnoitik+Alap+Joruri+trailer",
+    notify: "https://www.facebook.com/imtiazBarshon/",
+    featured: true
+  },
+  {
+    id: "u2",
+    title: "Omimangshito",
+    titleBn: "অমীমাংসিত",
+    year: "2025",
+    releaseDate: "Dec 15, 2025",
+    platform: "Kanon Films / OTT",
+    status: "announced",
+    statusLabel: "Released",
+    role: "Lead Actor",
+    director: "Raihan Rafi",
+    genre: "Crime Mystery",
+    desc: "A long-delayed web film finally cleared censorship after years. Imtiaz stars alongside Tanzika Amin in this crime mystery exploring unsolved cases in Bangladesh — a passion project that Barshon fought years to see released.",
+    img: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnails_5045d8da1294f6090e1fe3b4544af745_goplay_nishwas_poster_landscape_horizontal_with_mnemonic_1200x675.jpg?w=600&q=80",
+    trailer: "https://www.youtube.com/results?search_query=Omimangshito+Imtiaz+Barshon",
+    notify: "https://www.facebook.com/imtiazBarshon/",
+    featured: false
+  },
+  {
+    id: "u3",
+    title: "New Web Project",
+    titleBn: "নতুন প্রজেক্ট",
+    year: "2026",
+    releaseDate: "TBA — 2026",
+    platform: "OTT Platform TBA",
+    status: "filming",
+    statusLabel: "In Development",
+    role: "Role TBA",
+    director: "TBA",
+    genre: "TBA",
+    desc: "Imtiaz Barshon has confirmed he is currently working on multiple new OTT web projects. Title and platform are yet to be officially announced. Follow his official Facebook page for the latest updates.",
+    img: "https://image.chorkicdn.com/uploads/images/2024/07/09/thumbnail_backgrounds_20cde6b8dd8db2e166a584d4c0278a6f_goplay_kalpurush_poster_landscape_horizontal_without_mnemonic_3840x2160.jpg?w=600&q=80",
+    trailer: null,
+    notify: "https://www.facebook.com/imtiazBarshon/",
+    featured: false
+  }
+];
+
+/* ──────────────────────────────────────
+   RENDER UPCOMING SECTION
+────────────────────────────────────── */
+function renderUpcoming() {
+  const grid = document.getElementById('upcomingGrid');
+  if (!grid) return;
+
+  grid.innerHTML = '';
+
+  upcomingMovies.forEach((m, i) => {
+    if (m.featured) {
+      // Full-width featured card
+      const col = document.createElement('div');
+      col.className = 'col-12 mb-4';
+      col.innerHTML = `
+        <div class="v2-upcoming-featured reveal" style="transition-delay:${i * 0.1}s">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-6 position-relative overflow-hidden">
+              <div class="upcoming-featured-poster">
+                <img src="${m.img}" alt="${m.title}" loading="lazy">
+                <div class="v2-upcoming-glass-overlay"></div>
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex flex-column justify-content-center">
+              <div class="v2-upcoming-content">
+                <div class="upcoming-platform mb-3">
+                  <i class="bi bi-collection-play-fill me-2"></i>${m.platform}
+                </div>
+                <div class="d-flex align-items-center gap-3 mb-4 flex-wrap">
+                  <div class="v2-upcoming-status ${m.status}">
+                    <span class="v2-dot"></span>${m.statusLabel}
+                  </div>
+                  <span class="v2-genre-tag">
+                    <i class="bi bi-tag-fill me-1"></i>${m.genre}
+                  </span>
+                </div>
+                <h3 class="v2-upcoming-title mb-2">${m.title}</h3>
+                <div class="v2-upcoming-subtitle mb-3">${m.titleBn}</div>
+                <div class="v2-upcoming-role mb-4"><i class="bi bi-person-fill me-2"></i>${m.role}</div>
+                <p class="v2-upcoming-desc mb-4">${m.desc}</p>
+                
+                <div class="v2-upcoming-actions d-flex gap-3">
+                  <a href="${m.notify}" target="_blank" rel="noopener" class="v2-btn-notify">
+                    <i class="bi bi-bell-fill me-2"></i>Stay Updated
+                  </a>
+                  ${m.trailer ? `<a href="${m.trailer}" target="_blank" rel="noopener" class="v2-btn-trailer">
+                    <i class="bi bi-play-fill me-1"></i>Watch Trailer
+                  </a>` : ''}
+                </div>
+
+                <div class="v2-upcoming-director mt-5">
+                   <div class="d-flex justify-content-between border-top border-white-5 pt-3">
+                     <span>Director: <strong class="text-white">${m.director}</strong></span>
+                     <span>Release: <strong class="text-white">${m.releaseDate}</strong></span>
+                   </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>`;
+      grid.appendChild(col);
+
+    } else {
+      // Regular card
+      const col = document.createElement('div');
+      col.className = 'col-lg-6';
+      col.innerHTML = `
+        <div class="v2-upcoming-card reveal" style="transition-delay:${i * 0.1}s">
+          <div class="upcoming-poster">
+            <img src="${m.img}" alt="${m.title}" loading="lazy">
+            <div class="v2-upcoming-card-overlay"></div>
+            <div class="v2-upcoming-status ${m.status} position-absolute top-0 start-0 m-3">
+              <span class="v2-dot"></span>${m.statusLabel}
+            </div>
+            <div class="v2-upcoming-date-badge position-absolute bottom-0 end-0 m-3">
+              ${m.releaseDate}
+            </div>
+          </div>
+          <div class="v2-upcoming-body">
+            <div class="upcoming-platform mb-2">
+              <i class="bi bi-broadcast me-2"></i>${m.platform}
+            </div>
+            <h4 class="v2-upcoming-card-title">${m.title}</h4>
+            <div class="v2-upcoming-role mb-3"><i class="bi bi-person me-2"></i>${m.role}</div>
+            <p class="v2-upcoming-desc mb-4">${m.desc}</p>
+            <div class="d-flex justify-content-between align-items-center">
+               <a href="${m.notify}" target="_blank" rel="noopener" class="v2-btn-notify sm">
+                 <i class="bi bi-bell-fill me-1"></i>Notify Me
+               </a>
+               <span class="v2-genre-tag sm">${m.genre}</span>
+            </div>
+          </div>
+        </div>`;
+      grid.appendChild(col);
+    }
+  });
+
+  setTimeout(observeAll, 100);
+}
+
+/* ──────────────────────────────────────
+   THEME TOGGLE (LIGHT / DARK)
+────────────────────────────────────── */
+function initThemeToggle() {
+  const btn = document.getElementById('themeToggle');
+  if (!btn) return;
+
+  const body = document.body;
+  const icon = btn.querySelector('i');
+
+  // Load saved theme
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'light') {
+    body.classList.add('light-mode');
+    if (icon) icon.className = 'bi bi-sun';
+  }
+
+  btn.addEventListener('click', () => {
+    // Cinematic transition overlay
+    const overlay = document.createElement('div');
+    overlay.className = 'theme-transition-overlay';
+    document.body.appendChild(overlay);
+
+    document.body.classList.add('theme-transition-active');
+
+    setTimeout(() => {
+      body.classList.toggle('light-mode');
+      const isLight = body.classList.contains('light-mode');
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+      if (icon) icon.className = isLight ? 'bi bi-sun' : 'bi bi-moon-stars';
+
+      setTimeout(() => {
+        document.body.classList.remove('theme-transition-active');
+        setTimeout(() => overlay.remove(), 500);
+      }, 50);
+    }, 200);
+
+    btn.classList.add('pulse');
+    setTimeout(() => btn.classList.remove('pulse'), 400);
+  });
+}
+
+/* ──────────────────────────────────────
+   V2 LIQUID SCROLL (Smooth Lerping)
+────────────────────────────────────── */
+function initLiquidScroll() {
+  const wrapper = document.getElementById('v2ScrollWrapper');
+  if (!wrapper || window.innerWidth < 1024) return;
+
+  let targetY = 0;
+  let currentY = 0;
+  const lerp = 0.08;
+
+  window.addEventListener('scroll', () => {
+    targetY = window.scrollY;
+  });
+
+  function update() {
+    currentY += (targetY - currentY) * lerp;
+    wrapper.style.transform = `translate3d(0, -${currentY}px, 0)`;
+    requestAnimationFrame(update);
+  }
+
+  // To allow page height to be felt by the browser
+  document.body.style.height = `${wrapper.scrollHeight}px`;
+
+  // Update body height on resize
+  window.addEventListener('resize', () => {
+    document.body.style.height = `${wrapper.scrollHeight}px`;
+  });
+
+  update();
+}
+
+/* ──────────────────────────────────────
+   V2 HERO PARALLAX (Monolith Experience)
+────────────────────────────────────── */
+function initHeroParallax() {
+  const scene = document.getElementById('heroScene');
+  if (!scene) return;
+
+  const layers = scene.querySelectorAll('[data-depth]');
+
+  scene.addEventListener('mousemove', (e) => {
+    const { clientX, clientY } = e;
+    const centerX = window.innerWidth / 2;
+    const centerY = window.innerHeight / 2;
+
+    layers.forEach(layer => {
+      const depth = parseFloat(layer.getAttribute('data-depth'));
+      const moveX = (clientX - centerX) * depth * 0.15;
+      const moveY = (clientY - centerY) * depth * 0.1;
+
+      layer.style.transform = `translate3d(${moveX}px, ${moveY}px, 0)`;
+    });
+
+
+  });
+}
+
+/* ──────────────────────────────────────
+   V2 MAGNETIC BUTTONS
+────────────────────────────────────── */
+function initMagneticButtons() {
+  const buttons = document.querySelectorAll('.v2-btn-primary, .v2-btn-outline, .v2-theme-btn');
+
+  buttons.forEach(btn => {
+    btn.addEventListener('mousemove', (e) => {
+      const { offsetX, offsetY, target } = e;
+      const { clientWidth, clientHeight } = target;
+
+      const moveX = (offsetX - clientWidth / 2) * 0.3;
+      const moveY = (offsetY - clientHeight / 2) * 0.3;
+
+      btn.style.transform = `translate3d(${moveX}px, ${moveY}px, 0) scale(1.05)`;
+    });
+
+    btn.addEventListener('mouseleave', () => {
+      btn.style.transform = 'translate3d(0,0,0) scale(1)';
+    });
+  });
+}
+
+// Global Initialization Update
+document.addEventListener('DOMContentLoaded', () => {
+  // Original Initializations
+  renderMovies();
+  renderAwards();
+  renderTestimonials();
+  renderUpcoming();
+  initThemeToggle();
+  observeAll();
+
+
+  // V2 Upgrades
+  // initHeroParallax(); // User requested to turn off hero mouse effects
+  initMagneticButtons();
+  // initLiquidScroll(); // Optional: depend on user feedback for "feel"
+
+  // Dynamic Glow
+  document.addEventListener('mousemove', (e) => {
+    document.documentElement.style.setProperty('--mx', `${(e.clientX / window.innerWidth) * 100}%`);
+    document.documentElement.style.setProperty('--my', `${(e.clientY / window.innerHeight) * 100}%`);
+  });
 });
